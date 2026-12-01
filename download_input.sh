@@ -6,4 +6,4 @@ session=$3
 curl "https://adventofcode.com/${year}/day/${day}/input" \
   -H "cookie: session=${session}" \
   --compressed \
-  -o "$(pwd)/day_${day}.input"
+  -o "$(pwd)/${year}/day_${day}.input"
